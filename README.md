@@ -2,7 +2,7 @@
 
 Projet d'intégration du cours 420-PRJ-OS, Collège O'Sullivan de Montréal (automne 2026), réalisé par Franck Dylan. Il consiste à concevoir, déployer et sécuriser le réseau d'Aurora Technologies, la PME du scénario du cours, puis à le relier à un serveur dans Microsoft Azure.
 
-Huit machines virtuelles composent l'infrastructure : sept dans VMware Workstation et une dans Azure. Toutes les étapes sont documentées dans le [rapport complet](Rapport_Final_Projet_Aurora.pdf), avec 668 captures d'écran.
+Huit machines virtuelles composent l'infrastructure : sept dans VMware Workstation et une dans Azure. Toutes les étapes sont documentées dans le [rapport complet](https://github.com/FDylan19/projet-aurora-infrastructure-securisee/releases/tag/v1.0), avec 668 captures d'écran.
 
 ## Contexte
 
@@ -160,7 +160,7 @@ Pistes d'amélioration : sauvegarde des contrôleurs de domaine, centralisation 
 
 ## Rapport complet
 
-Le [rapport complet (PDF)](Rapport_Final_Projet_Aurora.pdf) contient la procédure pas à pas, les 668 captures, les tests et les problèmes en détail.
+Le [rapport complet (PDF)](https://github.com/FDylan19/projet-aurora-infrastructure-securisee/releases/tag/v1.0) contient la procédure pas à pas, les 668 captures, les tests et les problèmes en détail.
 
 | Sujet | Sections du rapport |
 |---|---|
